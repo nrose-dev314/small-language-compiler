@@ -1,0 +1,10 @@
+go
+  x1 % 1
+  x4 % 4
+  x1 = 1 ;
+  go
+    x2 % 2
+    in x2 ;
+    out x2 + 2
+  og
+og

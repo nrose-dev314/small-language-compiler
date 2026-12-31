@@ -1,0 +1,16 @@
+x1 % 1
+x2 % 2
+go
+  x3 % 3
+  x4 % 4
+  in x1 ;
+  in  x3 ;
+  go
+     in x4 ;
+     in x2 ;
+     out x2
+  og ;
+  out x4 ;
+  out x3 ;
+  out x1
+og

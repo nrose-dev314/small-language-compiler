@@ -1,0 +1,7 @@
+x1 % 1
+x2 % 2
+go
+  in x1 ;
+  var x2 = x1 ;
+  out x2
+og

@@ -1,0 +1,7 @@
+x1 % 1
+go
+  in x1 ;
+  if ( x1 + 1 - 1 .ge 2 - 2 )
+    out x1
+  fi
+og

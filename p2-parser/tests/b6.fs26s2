@@ -1,0 +1,9 @@
+go
+  x1 % 1
+  x4 % 4
+  var x1 = 1 ;
+  if ( x1 .le 2 == 3 )
+     out x1
+  fi
+og
+og

@@ -1,0 +1,14 @@
+# Build output
+*.o
+P0
+P1
+P2
+P3
+P4
+comp
+compile
+
+# Files created when the programs run
+*.asm
+*.preorder
+*.postorder

@@ -1,0 +1,11 @@
+x1 % 1
+go
+  in x1 ;
+  loop
+  go
+      out x1 ;
+      var x1 = x1 - 1
+  og
+  ( x1 .ge 1 )
+  pool
+og
