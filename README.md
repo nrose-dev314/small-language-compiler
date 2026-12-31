@@ -1,6 +1,6 @@
-# CS 4280: Program Translation (UMSL, Fall 2026)
+# Small Language Compiler
 
-A compiler for a small programming language, written in C++ and built one stage at a time. Each project adds the next stage of the compiler on top of the last, from reading characters to writing assembly code.
+A compiler for a small programming language, written in C++ for my Fall 2026 compilers course and built one stage at a time. Each project adds the next stage of the compiler on top of the last, from reading characters to writing assembly code.
 
 ```
 source code ─▶ scanner ─▶ parser ─▶ static semantics ─▶ code generator ─▶ assembly
@@ -32,6 +32,6 @@ Test programs are in each project's `tests` folder (or in the project folder for
 
 ## About this coursework
 
-These were written for UMSL's CS 4280.
+These were written as coursework for my Program Translation (compilers) class.
 
 Nathan Rose: [GitHub](https://github.com/nrose-dev314) · [LinkedIn](https://www.linkedin.com/in/nathan-rose-301461322/)
